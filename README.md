@@ -1,6 +1,5 @@
 <!-- <img src="./banner.svg" width="100%" alt="Banner" /> -->
-<img src="https://cdn.jsdelivr.net/gh/SudipSaha00002/SudipSaha00002@ede1958/banner.svg" width="100%" alt="Banner" />
-
+<img src="https://sudipsaha00002.github.io/SudipSaha00002/banner.svg" width="100%" alt="Banner" />
 
 
 
