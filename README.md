@@ -1,5 +1,13 @@
 <!-- <img src="./banner.svg" width="100%" alt="Banner" /> -->
-<img src="https://sudipsaha00002.github.io/SudipSaha00002/banner.svg" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Sudip%20Kumar%20Saha&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Undergraduate%20Student%20of%20CSE%2CBUET&descSize=18&descAlignY=55&textBg=false" width="100%" />
+
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />&nbsp; Hi, This is Sudip Kumar Saha
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&multiline=false&width=600&lines=%F0%9F%A4%96+AI%2FML+Enthusiastic;%F0%9F%93%9A+Always+Try+To+Learn+New+Things" alt="Typing SVG" />
+</p>
 
 
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Sudip%20Kumar%20Saha&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Undergraduate%20Student%20of%20CSE%2CBUET&descSize=18&descAlignY=55&textBg=false"/>-->
