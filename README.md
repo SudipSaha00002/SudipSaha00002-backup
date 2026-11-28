@@ -1,12 +1,11 @@
-<!-- <img src="banner.svg" width="100%" alt="Banner"/> -->
-<img src="https://raw.githubusercontent.com/SudipSaha00002/SudipSaha00002/main/banner.svg" width="100%" alt="Banner" />
+<img src="./banner.svg" width="100%" alt="Banner" />
 
 
 
 
 
 
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Sudip%20Kumar%20Saha&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Undergraduate%20Student%20of%20CSE%2CBUET&descSize=18&descAlignY=55&textBg=false"/> --
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Sudip%20Kumar%20Saha&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Undergraduate%20Student%20of%20CSE%2CBUET&descSize=18&descAlignY=55&textBg=false"/>-->
 
 <!-- <h1 align="center">
   <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />&nbsp; Hi, This is Sudip Kumar Saha
@@ -172,7 +171,6 @@
 <p align="center">
   <a href="https://github.com/SudipSaha00002">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SudipSaha00002&langs_count=8&layout=compact&theme=nightowl&border_radius=10" alt="Top Languages" />
-  </a>
   </a>
 </p>
 
